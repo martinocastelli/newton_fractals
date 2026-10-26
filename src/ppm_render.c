@@ -60,6 +60,9 @@ void ppm_set_pixel_color(size_t h, size_t w, color_e color, bool set_Nres) {
 			data[h][w].r = clr_code;
 			data[h][w].g = clr_code;
 			data[h][w].b = clr_code;
+			break;
+		default:
+			fprintf(stderr, "invalid color_e code\n");
 	}
 }
 void ppm_set_pixel_rgb(size_t h, size_t w, rgb_d rgb) {

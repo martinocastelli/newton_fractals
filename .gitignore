@@ -1,4 +1,6 @@
 *.ppm
+*.png
+*.jpg
 build/
 *.out
 

@@ -10,7 +10,7 @@ static const char DEFAULT_FILE_NAME[] = "out.ppm";
 static const char MAGIC_NUMBER[] = "P6";
 enum {
 	COLOR_RESOLUTION = 256,
-	WIDTH = 1920,
+	WIDTH =  1920,
 	HEIGHT = 1200,
 };
 
